@@ -2,7 +2,7 @@
 * Crear cuentahabiente - josuem
 * Imprimir recibo - ariherna
 * Checar saldo - sebastiannoriega
-* Cambiar nip - criss
+* CambiarNip() - Cambiar Nip - Criss
 * Bloquear nip - alexa
 * Hacer retiro - sabino
 * Crear “bases de datos" - alegalindo
